@@ -15,10 +15,10 @@ Config aa-mysql, it will be the default configuration of subsequent connections.
 
 ### top-level#create()
 
-Create a new connection.
+Create a new connection.  
 `@return` connection
 
 ### top-level#createPool()
 
-Create a new connection pool.
+Create a new connection pool.  
 `@return` pool
