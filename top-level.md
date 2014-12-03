@@ -2,7 +2,7 @@
 
 ### top-level#config(options)
 
-Config aa-mysql, it will be the default configuration of subsequent connections.
+Config aa-mysql, it will be the default configuration of subsequent connections.  
 `options` supports the following properties:  
 * `host` mysql server url `default: localhost`
 * `port` listening port of mysql server `default: 3306`
