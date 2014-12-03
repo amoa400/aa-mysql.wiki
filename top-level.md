@@ -16,9 +16,9 @@ Config aa-mysql, it will be the default configuration of subsequent connections.
 ### top-level#create()
 
 Create a new connection.  
-`@return` connection
+`@return` [conn](https://github.com/amoa400/aa-mysql/wiki/conn)
 
 ### top-level#createPool()
 
 Create a new connection pool.  
-`@return` pool
+`@return` [pool](https://github.com/amoa400/aa-mysql/wiki/pool)
