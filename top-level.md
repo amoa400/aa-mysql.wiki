@@ -11,4 +11,4 @@ Config aa-mysql, it will be the default configuration of subsequent connections.
 * `prefix` prefix string of table `default: empty`
 * `db` default database to operate `default: empty`
 * `connLimit` maximum connections of connection pool `default: 20`
-* `deadTime` a connection will be killed if it's not active in deadTime `default: 30(seconds)`
+* `deadTime` a connection will be killed if it have no any action in deadTime `default: 30(seconds)`
