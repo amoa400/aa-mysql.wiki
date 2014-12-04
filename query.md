@@ -2,6 +2,7 @@
 
 ### query#filed()
 
+```js
 /**
  * set filed
  * 
@@ -18,9 +19,11 @@
  *   field(['COUNT(`a`)', true, 'count']) -> SELECT COUNT(`a`) AS `count` ...
  *   field('a', ['COUNT(`b`)', true, 'count', true]) -> SELECT `a`, COUNT(`b`) AS count ...
  */
+```
 
 ### query#field()
 
+```js
 /**
  * set where
  * 
@@ -63,9 +66,11 @@
  *     WHERE (`a` = 1 AND (`b` = 2 OR `c` < 3)) OR (`d` = 4 AND `e` = DAYOFWEEK(5)) ...
  *   where('a = 1') -> WHERE a = 1 ...
  */
+```
 
 ### query#order()
 
+```js
 /**
  * set order
  * 
@@ -81,3 +86,4 @@
  *   order('COUNT(`a`)', 'DESC', true) -> ORDER BY COUNT(`a`) DESC ...
  *   order(['a'], ['COUNT(`b`)', 'DESC', true]) -> ORDER BY `a` ASC, COUNT(`b`) DESC ...
  */
+```
