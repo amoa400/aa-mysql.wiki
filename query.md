@@ -21,7 +21,7 @@
  */
 ```
 
-### query#field()
+### query#where()
 
 ```js
 /**
@@ -87,3 +87,94 @@
  *   order(['a'], ['COUNT(`b`)', 'DESC', true]) -> ORDER BY `a` ASC, COUNT(`b`) DESC ...
  */
 ```
+
+### query#limit()
+
+```js
+/* 
+ * set limit
+ *
+ * @param {Number} offset (default: 0)
+ * @param {Number} rows
+ */ 
+```
+
+### query#page()
+
+```js
+/* 
+ * set page limit
+ *
+ * @param {Number} pagination (default: 1)
+ * @param {Number} rows per page (default: 10)
+ */ 
+```
+
+### query#join()
+
+```js
+/**
+ * set join
+ *
+ *
+ * @param {String} join table name
+ * @param {Object} join condition (default: null) (usage: see where)
+ *
+ * if there are multiple join data, you can use the following method:
+ *   (name, [name, on], [name, on], ...)
+ *
+ * @example:
+ *   join('a') -> JOIN `a` ...
+ *   join('a', {b: 1}) -> JOIN `a` ON `b` = 1 ...
+ *   join(['c'], ['a', {b: 1}]) -> JOIN `c` JOIN `a` ON `b` = 1 ...
+ */
+```
+
+### query#option()
+
+```js
+/**
+ * set query option
+ *
+ * @param {Object} option
+ *   explain {Boolean} explain the query process (default: false) 
+ *   show {Boolean} show the sql (console.log) (default: false) 
+ *   get {Boolean} get the sql (will return) (default: false) 
+ */
+```
+
+### query#select()
+### query#find()
+### query#delete()
+
+### query#insert()
+
+```js
+/**
+ * insert
+ *
+ * @param {Object} data
+ *
+ * if there are multiple data, you can use the following method:
+ *   ([data, data, data, ...])
+ *
+ * @example:
+ *   insert({a: 1, b: 2}) -> INSERT INTO `table`(`a`, `b`) VALUES(1, 2) ...
+ *   insert([{a: 1, b: 2}, {a: 3, b: 4}]) -> INSERT INTO `table` (`a`, `b`) VALUES (1, 2), (3, 4) ...
+ */
+```
+
+### query#update()
+
+```js
+/**
+ * update
+ *
+ * @param {Object} data
+ *
+ * @example:
+ *   update({a: 1, b: 2}) -> UPDATE `table` SET `a` = 1, `b` = 2 ...
+ */
+```
+
+### query#exec()
