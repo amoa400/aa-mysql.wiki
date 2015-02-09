@@ -1,10 +1,10 @@
 ## query
 
-### query#filed()
+### query#field()
 
 ```js
 /**
- * set filed
+ * set field
  * 
  * @param {String} field name
  * @param {Boolean} not escape field (default: false)
